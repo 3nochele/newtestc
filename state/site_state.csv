@@ -1,6 +1,6 @@
 host,first_seen,last_alive,last_verdict,last_checked,consecutive_fail,down_since,total_checks,total_alive,plugin_state,plugin_posts,plugin_rendered
-abelcarlos.great-site.net,2026-09-15 11:34:08,2026-12-21 12:16:42,ALIVE,2026-12-21 12:16:42,0,,22,22,absent,,
-atedupmondo.lovestoblog.com,2026-09-15 11:34:08,2026-12-21 12:16:42,ALIVE,2026-12-21 12:16:42,0,,22,22,published,25,ok
-elmnewshuckle.kesug.com,2026-09-15 11:34:08,2026-12-21 12:16:42,ALIVE,2026-12-21 12:16:42,0,,22,22,published,26,ok
-journalwallstreet.lovestoblog.com,2026-09-15 11:34:08,2026-12-21 12:16:42,ALIVE,2026-12-21 12:16:42,0,,22,22,published,26,ok
-samuelstanbury.is-great.net,2026-09-15 11:34:08,2026-12-21 12:16:42,ALIVE,2026-12-21 12:16:42,0,,22,22,published,25,ok
+abelcarlos.great-site.net,2026-09-15 11:34:08,2026-12-26 11:18:31,ALIVE,2026-12-26 11:18:31,0,,23,23,absent,,
+atedupmondo.lovestoblog.com,2026-09-15 11:34:08,2026-12-26 11:18:31,ALIVE,2026-12-26 11:18:31,0,,23,23,published,26,ok
+elmnewshuckle.kesug.com,2026-09-15 11:34:08,2026-12-26 11:18:31,ALIVE,2026-12-26 11:18:31,0,,23,23,published,27,ok
+journalwallstreet.lovestoblog.com,2026-09-15 11:34:08,2026-12-26 11:18:31,ALIVE,2026-12-26 11:18:31,0,,23,23,published,27,ok
+samuelstanbury.is-great.net,2026-09-15 11:34:08,2026-12-26 11:18:31,ALIVE,2026-12-26 11:18:31,0,,23,23,published,26,ok

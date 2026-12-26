@@ -1,6 +1,6 @@
 # Sites needing attention
 
-Generated 2026-12-21 12:16:42 UTC
+Generated 2026-12-26 11:18:31 UTC
 
 | bucket | count | meaning |
 |---|---|---|
